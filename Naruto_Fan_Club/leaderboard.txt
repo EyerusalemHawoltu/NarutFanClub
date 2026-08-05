@@ -1,2 +1,5 @@
+kakshi,27
 yasir,14
+eyerusalem,5
+jerry,4
 powers,0
